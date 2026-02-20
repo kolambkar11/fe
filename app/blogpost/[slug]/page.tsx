@@ -33,7 +33,7 @@ export default function Page({
     const data = json?.data?.[0];
     if (data) {
       setArticle(data);
-      document.title = `${data.title} | Harry's Developer Portfolio`;
+      document.title = `${data.title} | Kolambkar's Developer Portfolio`;
     }
   };
 
